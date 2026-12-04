@@ -1,0 +1,16 @@
+../Core/Src/main.c:99:13:LCD_PrintLine	40	static
+../Core/Src/main.c:137:13:AllTrafficRed	8	static
+../Core/Src/main.c:143:13:ApplyTrafficState	16	static
+../Core/Src/main.c:167:13:EnterTrafficState	16	static
+../Core/Src/main.c:176:16:GetStateDuration	24	static
+../Core/Src/main.c:207:13:GetSignalA	16	static
+../Core/Src/main.c:214:13:GetSignalB	16	static
+../Core/Src/main.c:221:20:GetStateName	16	static
+../Core/Src/main.c:233:13:LogWithUptime	192	static
+../Core/Src/main.c:249:13:UpdateLCD	56	static
+../Core/Src/main.c:300:13:ConfigureButtonInterrupts	40	static
+../Core/Src/main.c:325:5:main	152	static
+../Core/Src/main.c:467:6:HAL_TIM_PeriodElapsedCallback	24	static
+../Core/Src/main.c:554:6:HAL_GPIO_EXTI_Callback	24	static
+../Core/Src/main.c:590:6:SystemClock_Config	88	static
+../Core/Src/main.c:634:6:Error_Handler	4	static,ignoring_inline_asm

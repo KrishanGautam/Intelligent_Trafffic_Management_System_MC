@@ -1,0 +1,14 @@
+../Core/Src/i2clcd.c:16:26:LCD_WriteExpander	3
+../Core/Src/i2clcd.c:30:26:LCD_PulseEnable	1
+../Core/Src/i2clcd.c:44:26:LCD_WriteNibble	2
+../Core/Src/i2clcd.c:56:26:LCD_WriteByte	3
+../Core/Src/i2clcd.c:76:26:LCD_FindBackpack	5
+../Core/Src/i2clcd.c:107:19:LCD_Init	13
+../Core/Src/i2clcd.c:173:19:LCD_SendCommand	5
+../Core/Src/i2clcd.c:190:19:LCD_SendData	2
+../Core/Src/i2clcd.c:200:19:LCD_Clear	1
+../Core/Src/i2clcd.c:205:19:LCD_SetCursor	3
+../Core/Src/i2clcd.c:217:19:LCD_SendString	4
+../Core/Src/i2clcd.c:238:19:LCD_Print	1
+../Core/Src/i2clcd.c:243:9:LCD_IsReady	1
+../Core/Src/i2clcd.c:248:9:LCD_GetAddress7Bit	1
